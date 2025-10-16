@@ -1,0 +1,256 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #000;
+}
+
+.container {
+    max-width: 1124px;
+    margin: 0 auto;
+}
+
+.header {
+    padding: 20px 0;
+}
+
+.logo {
+    margin-left: 0;
+}
+
+.button-login {
+    width: 78px;
+    height: 40px;
+    border: 1px solid #E0E0E0;
+    background-color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 16px;
+}
+
+.basket-link {
+    display: inline-block;
+    width: 40px;
+    height: 72px;
+    text-align: center;
+    line-height: 72px;
+}
+
+.basket-icon {
+    width: 18.95px;
+    height: 21.74px;
+    vertical-align: middle;
+}
+
+.main {
+    padding-top: 30px;
+    margin-bottom: 40px;
+}
+
+.search-container {
+    width: 962px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #626262;
+}
+
+.search-input {
+    width: 100%;
+    border: none;
+    padding: 15px 0;
+    font-size: 16px;
+    color: #626262;
+}
+
+.search-input::placeholder {
+    color: #626262;
+}
+
+
+.search-input:focus {
+    outline: none;
+}
+
+.page-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.restaurant-card {
+    margin-bottom: 16px;
+    text-decoration: none;
+    color: #000;
+    display: block;
+}
+
+.card-image {
+    width: 100%;
+    height: 256px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.card-cuisine {
+    font-size: 14px;
+    color: #626262;
+}
+
+.card-time {
+    font-size: 14px;
+    color: #626262;
+    margin-top: 10px;
+}
+
+/* Responsive styles */
+@media (max-width: 1199px) {
+    .container {
+        max-width: 768px;
+    }
+    .logo {
+        margin-left: 0;
+    }
+    .search-container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: 320px;
+    }
+    .header .end-xs {
+        justify-content: flex-end;
+        display: flex;
+    }
+    .button-login {
+        margin-right: 8px;
+    }
+    .basket-link {
+        width: auto;
+        height: auto;
+    }
+}
+
+/* Footer styles */
+.footer {
+    background-color: #262626;
+    padding: 30px 0;
+    color: #fff;
+    max-width: 1124px;
+    margin: 40px auto 0;
+}
+
+.footer-logo {
+    margin-left: 81.62px;
+    margin-bottom: 20px;
+}
+
+.footer-line {
+    height: 1px;
+    background-color: #979797;
+    width: 956px;
+    margin: 0 auto 20px;
+}
+
+.lang-selector-btn {
+    width: 227px;
+    height: 40px;
+    background-color: #3b3b3b;
+    border-radius: 3px;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 0 7px;
+    justify-content: space-between;
+    cursor: pointer;
+    color: #fff;
+}
+
+.lang-selector-btn img {
+    width: 15.72px;
+    height: 15.72px;
+}
+
+.lang-selector-btn span {
+    margin: 0 7px;
+}
+
+.footer-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 7px;
+}
+
+.social-links a {
+    margin-right: 7px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-links a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer-app-badges-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.app-badge-1 {
+    width: 120.66px;
+    height: 40px;
+}
+
+.app-badge-2 {
+    width: 135px;
+    height: 40px;
+    margin-left: 20px;
+}
+
+.footer-bottom-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 20px; /* 320px was too much */
+}
+
+.footer-bottom-container span {
+    margin-right: 50px;
+}
+
+.footer-bottom-container a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 25px;
+}
+
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 80px;
+    height: 80px;
+    background-color: #59BD5A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    display: none; /* Hidden by default */
+}
+
+.footer-main-content {
+    margin-left: 81.62px;
+}

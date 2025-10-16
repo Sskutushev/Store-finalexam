@@ -53,16 +53,23 @@ document.addEventListener('DOMContentLoaded', function() {
             cuisine: '₽₽₽ • Европейская',
             image: 'img/photo8.png',
             time: '30 - 40 мин'
+        },
+        {
+            name: 'Трактир «Пушкин»',
+            cuisine: '₽₽₽ • Европейская',
+            image: 'img/photo9.png',
+            time: '40 - 50 мин'
         }
     ];
 
     const container = document.getElementById('restaurants-container');
+    const showMoreBtn = document.getElementById('show-more-btn');
 
     if (container) {
-        restaurants.forEach(restaurant => {
+        restaurants.forEach((restaurant, index) => {
             const card = `
-                <div class="col-lg-4 col-md-6 col-xs-12">
-                    <a href="restaurant.html" class="restaurant-card">
+                <div class="col-lg-4 col-md-6 col-xs-12 restaurant-card-wrapper">
+                    <a href="restaurant.html?id=${index}" class="restaurant-card">
                         <img src="${restaurant.image}" alt="${restaurant.name}" class="card-image">
                         <h3 class="card-title">${restaurant.name}</h3>
                         <p class="card-cuisine">${restaurant.cuisine}</p>
@@ -71,6 +78,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
             `;
             container.innerHTML += card;
+        });
+    }
+
+    if (showMoreBtn) {
+        showMoreBtn.addEventListener('click', () => {
+            const container = document.getElementById('restaurants-container');
+            container.classList.add('show-all');
+            showMoreBtn.style.display = 'none';
         });
     }
 

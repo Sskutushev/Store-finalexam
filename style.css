@@ -254,3 +254,112 @@ body {
 .footer-main-content {
     margin-left: 81.62px;
 }
+
+.show-more-btn {
+    width: 220px;
+    height: 40px;
+    background-color: rgba(89, 189, 90, 0.85);
+    border-radius: 90px;
+    border: 1px solid #3B3B3B;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Desktop: hide cards after the 9th */
+@media (min-width: 1200px) {
+    .restaurant-card-wrapper:nth-child(n+10) {
+        display: none;
+    }
+    #restaurants-container.show-all .restaurant-card-wrapper {
+        display: block;
+    }
+}
+
+/* Tablet: hide cards after the 6th */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .restaurant-card-wrapper:nth-child(n+7) {
+        display: none;
+    }
+    #restaurants-container.show-all .restaurant-card-wrapper {
+        display: block;
+    }
+}
+
+/* Mobile: hide cards after the 4th */
+@media (max-width: 767px) {
+    .restaurant-card-wrapper:nth-child(n+5) {
+        display: none;
+    }
+    #restaurants-container.show-all .restaurant-card-wrapper {
+        display: block;
+    }
+}
+
+/* Restaurant page hero section */
+.hero-section {
+    height: 364px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    max-width: 1124px;
+    margin: 0 auto;
+}
+
+.info-box {
+    width: 389px;
+    height: 204px;
+    background-color: #fff;
+    margin-left: 81px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.info-box-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.info-box-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.info-box-cuisine {
+    font-size: 14px;
+    color: #626262;
+}
+
+.time-badge {
+    width: 100px;
+    height: 32px;
+    background-color: #262626;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    border-radius: 90px;
+}
+
+@media (max-width: 1199px) {
+    .hero-section {
+        max-width: 768px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        max-width: 320px;
+        align-items: flex-start; /* Align to top */
+    }
+    .info-box {
+        margin: 50px auto 0; /* 50px from top, centered horizontally */
+    }
+}
